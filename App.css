@@ -1,0 +1,129 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🎨 Global Styles & Typography */
+:root {
+  --primary-color: #0070f3;
+  --secondary-color: #00aaff;
+  --background-light: #f7f9fc;
+  --text-dark: #1e1e1e;
+  --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body, html {
+  height: 100%;
+  background: var(--background-light);
+  font-family: 'Inter', 'Poppins', Arial, sans-serif;
+  color: var(--text-dark);
+}
+
+/* PAGE WRAPPER */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.app-header {
+  width:1850px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  padding: 20px 40px;
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.app-header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%; /* Make it round */
+  border: 3px solid rgba(255, 255, 255, 0.8);
+}
+
+.header-text h1 {
+  margin-bottom: -30px;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+}
+
+.wallet-address {
+  /* margin-top: 3px; */
+  margin-bottom: -5px;
+  padding: 4px 10px;
+  margin-left: 1200px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+}
+
+/* ===== MAIN 2-COLUMN LAYOUT ===== */
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1.5fr; /* Buy form is smaller, memos list is larger */
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr; /* Stack on smaller screens */
+    padding: 20px;
+  }
+}
+
+/* LEFT SIDE — BUY FORM CONTAINER */
+.buy-container {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: var(--shadow-light);
+  height: fit-content;
+}
+
+.buy-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--primary-color);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* RIGHT SIDE — MEMOS LIST */
+.memo-list {
+  padding: 20px;
+}
+
+.memo-list h2 {
+  font-size: 24px;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 5px;
+}
+
+/* FOOTER */
+.app-footer {
+  width: 100%;
+  background: #2c3e50; /* Darker, modern footer color */
+  color: #ecf0f1;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 13px;
+}
